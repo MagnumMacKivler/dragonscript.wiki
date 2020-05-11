@@ -6,6 +6,6 @@ please make sure they're actually sorted please
 ## B
 * 
 ## C
-* Cobalt Firestone (will turn into a link soon)
+* [Cobalt Firestone](https://github.com/MagnumMacKivler/dragonscript/wiki/Cobalt-Firestone)
 ## D
 * 
