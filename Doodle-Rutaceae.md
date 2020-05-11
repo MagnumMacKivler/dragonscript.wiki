@@ -18,7 +18,7 @@ Height: `4'7"` (Size: `0.7`)
 Age: `[temporary redaction]`
 
 ## Additional Info
-**Occupation:** `Waitress`,`Ex-Firelighter`
+**Occupation:** `Waitress`,`Ex-Railroad Firelighter`
 
 * **Backstory:**
 
