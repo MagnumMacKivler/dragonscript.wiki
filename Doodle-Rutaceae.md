@@ -1,0 +1,37 @@
+# Doodle Rutaceae
+
+//image goes here
+
+
+"Resident Neighborhood Sweet tooth"
+
+**Creator:** `[F-B] Seaboard`
+
+**Gender:** `Female`
+
+**Color:**
+
+Body: `N/A`
+Wings: `N/A`
+Height: `4'7"` (Size: `N/A`)
+
+Age: `173 Years`
+
+## Additional Info
+**Occupation:** `Waitress`
+
+* **Backstory:**
+
+Doodle is an amiable mother of 4 with a
+voracious appetite for anything with any
+amount of sugar content.
+Hatched as the eldest and most naive of
+two children to Calypso and Marmalade
+Rutaceae, her heart sometimes tends to
+escape her own reality.
+After marrying Zipadeedoodah Baskett at
+the age of 65, she soon grew her talent for
+parenting alongside her husband.
+
+
+* **Relationships**
