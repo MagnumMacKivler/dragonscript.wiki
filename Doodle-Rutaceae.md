@@ -11,7 +11,7 @@
 
 **Color:** `255,191,0`
 
-Body: `Yellow Scales`
+Body: `Yellow`
 Wings: `White`
 Height: `4'7"` (Size: `0.7`)
 
