@@ -1,6 +1,8 @@
 # Cobalt Firestone
 ![Imgur](https://i.imgur.com/R2ZstfX.png)
 
+**Creator:** `[FC&N] Magnum MacKivler`
+
 **Gender:** `Male`
 
 **Color:** `N/A`
