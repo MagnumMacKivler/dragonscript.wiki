@@ -11,3 +11,27 @@ please make sure they're actually sorted
 * [Cobalt Firestone](https://github.com/MagnumMacKivler/dragonscript/wiki/Cobalt-Firestone)
 ## D
 * [Doodle Rutaceae](https://github.com/MagnumMacKivler/dragonscript/wiki/Doodle-Rutaceae)
+## E
+*
+## F
+*
+## G
+*
+## H
+*
+## I
+*
+## J
+*
+## K
+*
+## L
+*
+## M
+*
+## N
+*
+## O
+*
+## P
+* [Pyrite Ignus](https://github.com/MagnumMacKivler/dragonscript/wiki/Pyrite-Ignus)
