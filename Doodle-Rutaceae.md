@@ -3,7 +3,7 @@
 //image goes here
 
 
-"Resident Neighborhood Sweet tooth"
+"Resident Neighborhood Sweet-Tooth"
 
 **Creator:** `[F-B] Seaboard`
 
@@ -13,7 +13,7 @@
 
 Body: `N/A`
 Wings: `N/A`
-Height: `4'7"` (Size: `N/A`)
+Height: `4'7"` (Size: `0.7`)
 
 Age: `[temporary redaction]`
 
