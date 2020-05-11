@@ -34,7 +34,7 @@ the age of [temporary redaction], she soon grew her talent for
 parenting alongside her husband.
 
 
-* **Relationships**
+:* **Relationships**
 
 
 `Zipadeedoodah "Zip" Basket Rutaceae- Spouse`
