@@ -15,7 +15,7 @@ Body: `N/A`
 Wings: `N/A`
 Height: `4'7"` (Size: `N/A`)
 
-Age: `173 Years`
+Age: `[temporary redaction]`
 
 ## Additional Info
 **Occupation:** `Waitress`
@@ -30,7 +30,7 @@ two children to Calypso and Marmalade
 Rutaceae, her heart sometimes tends to
 escape her own reality.
 After marrying Zipadeedoodah Baskett at
-the age of 65, she soon grew her talent for
+the age of [temporary redaction], she soon grew her talent for
 parenting alongside her husband.
 
 
