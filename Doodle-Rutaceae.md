@@ -11,8 +11,8 @@
 
 **Color:** `Yellow`
 
-Body: `N/A`
-Wings: `N/A`
+Body: `Yellow Scales`
+Wings: `White`
 Height: `4'7"` (Size: `0.7`)
 
 Age: `[temporary redaction]`
@@ -35,4 +35,4 @@ parenting alongside her husband.
 
 
 * **Relationships**
-`Zipadeedoodah "Zip" Basket Rutaceae`- Spouse
+`Zipadeedoodah "Zip" Basket Rutaceae- Spouse`
