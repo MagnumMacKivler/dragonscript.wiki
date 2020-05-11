@@ -4,8 +4,7 @@ Here, We are working on collecting as much info on the many dragons out there.
 
 //work in progress stuff
 
-Characters Main Page
--Character pages
+[Characters Main Page](https://github.com/MagnumMacKivler/dragonscript/wiki/List-of-Dragons)
 
 Dragon stories/tales/events main page
 -pages
