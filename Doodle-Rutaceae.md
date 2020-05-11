@@ -9,7 +9,7 @@
 
 **Gender:** `Female`
 
-**Color:** `Yellow`
+**Color:** `255,191,0`
 
 Body: `Yellow Scales`
 Wings: `White`
@@ -35,4 +35,4 @@ parenting alongside her husband.
 
 
 * **Relationships**
-`Zipadeedoodah "Zip" Basket Rutaceae- Spouse`
+:`Zipadeedoodah "Zip" Basket Rutaceae- Spouse`
