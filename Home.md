@@ -9,3 +9,5 @@ Characters Main Page
 
 Dragon stories/tales/events main page
 -pages
+
+Special dergs (gods and such)
