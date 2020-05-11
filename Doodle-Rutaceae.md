@@ -9,7 +9,7 @@
 
 **Gender:** `Female`
 
-**Color:**
+**Color:** `Yellow`
 
 Body: `N/A`
 Wings: `N/A`
