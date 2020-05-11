@@ -18,11 +18,11 @@ Height: `4'7"` (Size: `0.7`)
 Age: `[temporary redaction]`
 
 ## Additional Info
-**Occupation:** `Waitress`
+**Occupation:** `Waitress`,`Ex-Firelighter`
 
 * **Backstory:**
 
-Doodle is an amiable mother of 4 with a
+Doodle is an amiable mother of 6 with a
 voracious appetite for anything with any
 amount of sugar content.
 Hatched as the eldest and most naive of
@@ -35,4 +35,4 @@ parenting alongside her husband.
 
 
 * **Relationships**
-
+`Zipadeedoodah "Zip" Basket Rutaceae`- Spouse
