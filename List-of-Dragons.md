@@ -1,5 +1,7 @@
-# Collection of all Dragons, Sorted by Alphabet
-please make sure they're actually sorted please
+# Collection of all Dragons, (Semi)Sorted by Alphabet
+please make sure they're actually sorted
+
+[Example Character Page](https://github.com/MagnumMacKivler/dragonscript/wiki/Example-Dragon-Info-Sheet)
 
 ## A
 * 
