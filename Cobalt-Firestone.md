@@ -1,5 +1,5 @@
 # Cobalt Firestone
-![Appearance](https://imgur.com/a/bO6Bqgo)
+![Imgur](https://i.imgur.com/R2ZstfX.png)
 
 **Gender:** `Male`
 
