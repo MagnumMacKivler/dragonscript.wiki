@@ -19,7 +19,6 @@ Wings: `White`
 
 Height: `4'7"` (Size: `0.7`)
 
-Age: `[temporary redaction]`
 
 ## Additional Info
 **Occupation:** `Waitress`,`Ex-Railroad Firelighter`
@@ -34,7 +33,7 @@ two children to Calypso and Marmalade
 Rutaceae, her heart sometimes tends to
 escape her own reality.
 After marrying Zipadeedoodah Baskett at
-the age of [temporary redaction], she soon grew her talent for
+the age of 25, she soon grew her talent for
 parenting alongside her husband.
 
 
