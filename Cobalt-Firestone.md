@@ -1,6 +1,8 @@
 # Cobalt Firestone
 ![Imgur](https://i.imgur.com/R2ZstfX.png)
 
+"I don't have a quote yet :(" 
+
 **Creator:** `[FC&N] Magnum MacKivler`
 
 **Gender:** `Male`
