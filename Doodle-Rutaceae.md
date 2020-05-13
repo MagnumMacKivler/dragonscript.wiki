@@ -28,13 +28,14 @@ Height: `4'7"` (Size: `0.7`)
 Doodle is an amiable mother of 6 with a
 voracious appetite for anything with any
 amount of sugar content.
-Hatched as the eldest and most naive of
+Hatched as the oldest of
 two children to Calypso and Marmalade
 Rutaceae, her heart sometimes tends to
-escape her own reality.
+carry her away from the reality of any situation
+she may find herself in.
 After marrying Zipadeedoodah Baskett at
 the age of 25, she soon grew her talent for
-parenting alongside her husband.
+parenting and confectioneries. 
 
 
 * **Relationships**
