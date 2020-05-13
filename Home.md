@@ -12,3 +12,5 @@ Dragon stories/tales/events main page
 -pages
 
 Special dergs (gods and such)
+
+### Special thanks to the dragon yearbook team, without you this wouldn't be a thing
