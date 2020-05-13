@@ -4,7 +4,7 @@ Here, We are working on collecting as much info on the many dragons out there.
 
 //work in progress stuff
 
-General Lore
+[General Information](https://github.com/MagnumMacKivler/dragonscript/wiki/General-Information) 
 
 [Characters Main Page](https://github.com/MagnumMacKivler/dragonscript/wiki/List-of-Dragons)
 
