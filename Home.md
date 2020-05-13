@@ -1,5 +1,5 @@
-Welcome to the dragonscript wiki!
-Here, We are working on collecting as much info on the many dragons out there.
+# Welcome to the dragonscript wiki!
+## Here, we are working on collecting as much info on the many dragons out there.
 //add some more info if you want
 
 //work in progress stuff
