@@ -3,7 +3,8 @@
 * [History](https://github.com/MagnumMacKivler/dragonscript/wiki/History)
 
 ### [Characters](https://github.com/MagnumMacKivler/dragonscript/wiki/List-of-Dragons)
-* 
+* Families
+* Notable characters
 
 ### General lore
 * [Religion](https://github.com/MagnumMacKivler/dragonscript/wiki/Religion)
