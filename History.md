@@ -1,4 +1,6 @@
-# A Brief Introduction
+# Draconic history
+
+![A dragon threatened by a fearless warrior](https://i.imgur.com/OZNMje5.jpg)
 
 Since the dawn of prehistory, dragons existed side by side with humans. In antiquity, however, the relationship 
 between Homo Sapiens and (then) Draco Reggius was not as auspicious as it is today. For countless years, 
@@ -23,14 +25,3 @@ Meanwhile, on the surface, the stories of the dragons and knights faded into leg
 their conquest. After many, many years, a few dragons gathered their courage and ventured to the surface once more. 
 Now, the dragons and the humans live in harmony, treating each other as different, but equal. Together, they set the 
 stage for Earth's introduction to the galactic stage... and the humans and dragons who live among the stars.
-
-# Facts about the dragon species (Draco Borealis)
-// this part is still very WIP, feel free to add information 
-
-* **Lifespan:** `N/A`
-* **Habitat:** `Mostly caves, N/A`
-* **Food of Choice:** `Radioactive Crystals`
-* **Max Height:** `N/A`
-* **Max Wingspan:** `N/A`
-* **Max Length:** `N/A`
-* **add more if you want**
