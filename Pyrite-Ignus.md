@@ -1,5 +1,5 @@
 # Pyrite Ignus
-![Imgur](https://steamcommunity.com/sharedfiles/filedetails/?id=2095099288)
+![Imgur](https://steamuserimages-a.akamaihd.net/ugc/1009314622592518667/2396FD9BAA4960BA99D07258A332750F5D4604C0/)
 
 "ISTP, amatuer metalworker, and calm, collected dude."
 
