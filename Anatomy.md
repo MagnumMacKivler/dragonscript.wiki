@@ -10,3 +10,5 @@ To do: Information about dragon anatomy
 * **Max Wingspan:** `N/A`
 * **Max Length:** `N/A`
 * **add more if you want**
+
+[Note: Data about older species of dragons/misc facts? Do Draco Reggius females have venom? something along those lines...]
