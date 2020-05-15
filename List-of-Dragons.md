@@ -35,3 +35,23 @@ please make sure they're actually sorted
 *
 ## P
 * [Pyrite Ignus](https://github.com/MagnumMacKivler/dragonscript/wiki/Pyrite-Ignus)
+## Q
+*
+## R
+*
+## S
+*
+## T
+*
+## U
+*
+## V
+*
+## W
+*
+## X
+*
+## Y
+*
+## Z
+* [Zircon Siltstone](https://github.com/MagnumMacKivler/dragonscript/wiki/Zircon-Siltstone)
