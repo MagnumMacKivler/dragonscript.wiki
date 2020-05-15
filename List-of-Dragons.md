@@ -38,7 +38,7 @@ please make sure they're actually sorted
 ## Q
 *
 ## R
-* [Rubywing, God of Atonement](https://github.com/MagnumMacKivler/dragonscript/wiki/RubyWing) 
+* [Rubywing](https://github.com/MagnumMacKivler/dragonscript/wiki/RubyWing) 
 ## S
 *
 ## T
