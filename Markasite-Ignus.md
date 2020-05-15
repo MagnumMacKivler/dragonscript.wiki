@@ -1,5 +1,7 @@
 # Markasite Ignus
 
+![Imgur](https://steamuserimages-a.akamaihd.net/ugc/1009314720170987482/19B7B0BD1E0732201AA8A854E4FA6DAEA5715454/)
+
 "Perpetually semi-employed, Unreasonably defensive"
 
 **Creator:** `Sir Metaladon`
