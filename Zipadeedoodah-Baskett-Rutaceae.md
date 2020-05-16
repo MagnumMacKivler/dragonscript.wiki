@@ -1,6 +1,6 @@
 # Zipadeedoodah Baskett Rutaceae
 
-![Imgur](https://i.imgur.com/3wAZPaq.jpg)
+![Imgur]()
 
 
 "Resident Neighborhood Sweet-Tooth"
