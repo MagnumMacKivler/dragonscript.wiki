@@ -37,4 +37,21 @@ and 60s. He was killed in a barfight with Hudson Central at the age of 109
 after attempting to defuse a longstanding family fued. 
 
 * **Relationships**
+
+Violet Baskett- Mother
+
+Florence Baskett- Father
+
 Doodle Rutaceae- Spouse
+
+Dot Rutaceae- Firstborn
+
+Strauss Rutaceae- Secondborn
+
+Debbie Rutaceae- Thirdborn
+
+Melicope Rutaceae- Fourthborn
+
+Leo - Fifthborn, Adopted Son
+
+Watney- Sixthborn, Adopted Son
