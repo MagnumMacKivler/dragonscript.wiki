@@ -19,6 +19,8 @@ Wings: `White`
 
 Height: `4'7"` (Size: `0.7`)
 
+Age: `122 Years Old`
+
 
 ## Additional Info
 **Occupation:** `Waitress`,`Ex-Railroad Firelighter`
