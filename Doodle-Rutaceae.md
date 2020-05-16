@@ -30,7 +30,7 @@ Age: `122 Years Old`
 Doodle is an amiable mother of 6 with a
 voracious appetite for anything with any
 amount of sugar content.
-Hatched as the oldest of
+Hatched in 1898, she was the oldest of
 two children to Calypso and Marmalade
 Rutaceae, her heart sometimes tends to
 carry her away from the reality of any situation
@@ -41,6 +41,12 @@ parenting and confectioneries.
 
 
 * **Relationships**
-
+Calypso Willam Rutaceae- Father
+Marmalade Rutaceae- Mother
 
 Zipadeedoodah "Zip" Basket Rutaceae- Spouse
+Dot Rutaceae- Firstborn
+Strauss Rutaceae- Secondborn
+Debbie Rutaceae- Thirdborn
+Melicope Rutaceae- Fourthborn 
+
