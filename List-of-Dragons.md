@@ -54,4 +54,5 @@ please make sure they're actually sorted
 ## Y
 *
 ## Z
+* [Zipadeedoodah Baskett Rutaceae](https://github.com/MagnumMacKivler/dragonscript/wiki/Zipadeedoodah-Baskett-Rutaceae)
 * [Zircon Siltstone](https://github.com/MagnumMacKivler/dragonscript/wiki/Zircon-Siltstone)
