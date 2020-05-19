@@ -42,7 +42,7 @@ please make sure they're actually sorted
 ## S
 *
 ## T
-*
+* [Titanus Terrus](https://github.com/MagnumMacKivler/dragonscript/wiki/Titanus-Terrus) 
 ## U
 *
 ## V
