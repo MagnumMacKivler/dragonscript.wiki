@@ -1,5 +1,5 @@
 # Titanus Terrus
-![Imgur](https://steamuserimages-a.akamaihd.net/ugc/1009314622592518667/2396FD9BAA4960BA99D07258A332750F5D4604C0/)
+![Imgur](https://steamuserimages-a.akamaihd.net/ugc/1009314720170990668/14CE22B44418F2BF99DA8BB3E3C4C5F1B0E9B04D/)
 
 "The horizon is a weird thing... you can never catch up with it!"
 
@@ -8,18 +8,18 @@
 **Gender:** `Male`
 
 **Color:** 
-* Body: `_,_,_`
-* Wings: `_,_,_`
+* Body: `35,54,92`
+* Wings: `12,24,66`
 
-**Height:** `_'_"` _(Size: `_`)_
+**Height:** `6'4"` (Size: `1`)
 
-**Born:** `____ ____`/ `__ yrs ago`
+**Born:** `Approx. 1850`/ `~170 yrs ago`
 
 **Occupation:** `Retired Explorer`
 
 * **Backstory:**
 
-Titanus Terrus was born to an unknown clan of dragons, hiding in the mountains of Oregon. Due to his upbringing on the move, he became very familiar with living in the wild, hunting for food and gleaning necessities from nature. After stumbling upon a human settlement, he became very curious about the civilized world at large, and wished to learn more about it. After numerous run-ins with unfriendly locals, he found a man who seemed to grasp his plight, and befriended him. He learned much of the humanity' ways and ideas from that family, as well as some broken English. From there, he made his entry into society, stopping in towns and villages for the locals to wonder about this strange blue creature. He was eventually sought out by an institution looking to learn and understand dragons at large (sightings of which were becoming ever more frequent), and was quickly put to work exploring vast, untouched wildernesses looking for more unseen groups of dragons. During his travels near the Gulf of Mexico, he met a beautiful dragoness by the name of Luxian Pharos. After a short time, the two were wedded, and lived happily in the southern US together. They hatched 4 children: Erudite, Celestite, Carbite and ____, who have since started families of their own.
+Titanus Terrus was born to an unknown clan of dragons, hiding in the mountains of Oregon. Due to his upbringing on the move, he became very familiar with living in the wild, hunting for food and gleaning necessities from nature. After stumbling upon a human settlement, he became very curious about the civilized world at large, and wished to learn more about it. After numerous run-ins with unfriendly locals, he found a man who seemed to grasp his plight, and befriended him. He learned much of the humanity' ways and ideas from that family, as well as some broken English. From there, he made his entry into society, stopping in towns and villages for the locals to wonder about this strange blue creature. He was eventually sought out by an institution looking to learn and understand dragons at large (sightings of which were becoming ever more frequent), and was quickly put to work exploring vast, untouched wildernesses looking for more unseen groups of dragons. During his travels near the Gulf of Mexico, he met a beautiful dragoness by the name of Luxian Pharos. After a short time, the two were wedded, and lived happily in the southern US together. They hatched 4 children: Erudite, Celestite, Carbite and Rhodite, who have since started families of their own.
 
 * **Hobbies:**
 
