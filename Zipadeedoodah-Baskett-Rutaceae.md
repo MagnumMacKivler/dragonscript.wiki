@@ -3,7 +3,7 @@
 ![Imgur](https://i.imgur.com/VCiPgt1.png)
 
 
-"Resident Neighborhood Sweet-Tooth"
+"Premium source of awful dad jokes. A lot of dad jokes."
 
 **Creator:** `[F-B] Seaboard`
 
